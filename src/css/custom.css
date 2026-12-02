@@ -425,3 +425,21 @@ pre, .prism-code { border-radius: var(--r-panel); border: 1px solid var(--hairli
   .navbar__items { align-items: center; gap: 12px; }
   .navbar__toggle { align-self: center; margin: 0; }
 }
+
+/* older-guide notice: a plain ruled line, no colour */
+.rb-version-banner {
+  border-top: 1px solid var(--ink-rule);
+  border-bottom: 1px solid var(--hairline);
+  padding: 12px 0;
+  margin-bottom: 24px;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--grey);
+}
+.rb-version-banner p { margin: 0; }
+.rb-version-banner a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+/* version switch in the top bar: sit on the same line as the other links */
+.navbar__items--right .dropdown { display: flex; align-items: center; }
+.navbar__items--right .dropdown > .navbar__link { padding: 0; }
+.dropdown__menu { border-radius: var(--r-panel); }

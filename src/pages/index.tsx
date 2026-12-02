@@ -44,6 +44,9 @@ export default function Home(): ReactNode {
               Fix a problem
             </Link>
           </div>
+          <p className={styles.older}>
+            On app 1.0? <Link to="/docs/1.0/welcome">See the app 1.0 guide</Link>.
+          </p>
         </header>
 
         <section className={styles.split}>

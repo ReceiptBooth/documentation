@@ -102,3 +102,11 @@
   .row { min-height: 64px; gap: 14px; }
   .value { display: none; }
 }
+
+.older {
+  margin: 24px 0 0;
+  font-size: 15px;
+  line-height: 23px;
+  color: var(--grey);
+}
+.older a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }

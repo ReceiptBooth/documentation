@@ -32,6 +32,12 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
+          // Current guide stays at /docs. The app 1.0 guide lives at /docs/1.0.
+          lastVersion: 'current',
+          versions: {
+            current: {label: 'App 1.1', path: '/'},
+            '1.0': {label: 'App 1.0', path: '1.0', banner: 'unmaintained', noIndex: true},
+          },
         },
         blog: false,
         theme: {
@@ -80,6 +86,11 @@ const config: Config = {
           to: '/docs/contact-support',
           label: 'Contact',
           position: 'left',
+        },
+        {
+          type: 'docsVersionDropdown',
+          position: 'right',
+          dropdownItemsAfter: [],
         },
         {
           href: 'https://receiptbooth.com/collections/paper',
